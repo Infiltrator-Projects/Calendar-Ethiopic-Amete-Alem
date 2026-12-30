@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `b1092cb7c8eb`. See the [current build and test](../README.md#build-and-test).
+
 # Ethiopian Amete Alem Calendar — copy validation
 
 ## Completed checks
