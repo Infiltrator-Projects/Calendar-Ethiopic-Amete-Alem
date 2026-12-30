@@ -4,6 +4,7 @@ The Ethiopian year begins with Meskerem. Twelve regular months are followed by P
 
 The InfiltratorOS calendar resource `ethiopic-amete-alem` implements the rules in the [Ethiopian Amete Alem Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
 
+- [History, cultural use, regional variants and annotated sources](docs/HISTORY.md) · also in the [manual](docs/GUIDE.pdf#page=14) from page 14
 - [Source history](SOURCE.md)
 
 ## Build and verify
